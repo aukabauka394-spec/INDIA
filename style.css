@@ -1,0 +1,111 @@
+/* Reset default margins and padding for a clean slate */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Roboto', sans-serif;  /* Best modern font */
+}
+
+/* Fullscreen black background */
+body {
+  background-color: #000;
+  color: #fff;
+  font-family: 'Roboto', sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  margin: 0;
+  font-size: 1rem;
+}
+
+/* Container centered with padding and rounded edges */
+.container {
+  text-align: center;
+  width: 90%;
+  max-width: 700px;
+  background: #111;
+  padding: 40px;
+  border-radius: 20px;
+  box-shadow: 0 0 30px rgba(255, 255, 255, 0.1);
+  border: 1px solid #333;
+}
+
+/* Header (India) with large font size */
+h1 {
+  font-size: 2.5rem;
+  color: #58a6ff; /* Soft blue for premium look */
+  margin-bottom: 40px;
+  font-weight: bold;
+  letter-spacing: 2px;
+}
+
+/* Time box for hours, minutes, and seconds */
+.time-box, .year-box {
+  background: #222;
+  padding: 20px;
+  border-radius: 10px;
+  margin-bottom: 20px;
+  box-shadow: 0 0 15px rgba(0, 0, 0, 0.3);
+}
+
+/* Styling each time data */
+p {
+  font-size: 1.3rem;
+  color: #fff;
+  margin: 10px 0;
+}
+
+strong {
+  color: #58a6ff;  /* Highlight text in blue for emphasis */
+}
+
+/* Horizontal line */
+hr {
+  border: 1px solid #444;
+  margin: 20px 0;
+}
+
+/* Styling for the countdown numbers */
+span {
+  font-weight: bold;
+  font-size: 2.5rem;
+  color: #58a6ff;  /* Soft blue for important data */
+}
+
+/* Button styling (Next button) */
+button {
+  background-color: #58a6ff;
+  color: white;
+  border: none;
+  padding: 15px 30px;
+  border-radius: 30px;
+  font-size: 1.2rem;
+  cursor: pointer;
+  transition: background 0.3s ease;
+  letter-spacing: 1px;
+}
+
+button:hover {
+  background-color: #4688a8;  /* Slight hover effect */
+}
+
+/* Responsive design for smaller screens */
+@media (max-width: 600px) {
+  h1 {
+    font-size: 2rem;
+  }
+
+  .time-box p, .year-box p {
+    font-size: 1.2rem;
+  }
+
+  span {
+    font-size: 2rem;
+  }
+
+  button {
+    font-size: 1rem;
+    padding: 12px 25px;
+  }
+}
